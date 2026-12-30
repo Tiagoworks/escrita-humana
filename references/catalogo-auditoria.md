@@ -1,8 +1,11 @@
 # Catálogo de Auditoria do Time Red (58 Padrões em PT-BR)
 
-**Quando usar:** exclusivamente dentro dos subagentes isolados de acusação do Time Red (Advogado Red A e Advogado Red B); nunca abrir no contexto principal do Escritor.
-
 > AVISO DE ISOLAMENTO: este arquivo pertence exclusivamente aos subagentes de acusação do Time Red em auditoria cega (Advogado Red A e Advogado Red B). O agente escritor principal e o subagente de Defesa da Norma Culta e Cirurgião nunca devem abrir este arquivo para não poluir o contexto de geração.
+
+## Sumário
+- Regras gerais de condenação
+- Frente A: Calques do inglês, ritmo frasal, pontuação e sintaxe PT-BR
+- Frente B: Léxico, conectores, aberturas, retórica e pragmática
 
 ## Regras gerais de condenação
 
